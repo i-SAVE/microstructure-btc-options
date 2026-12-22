@@ -1,0 +1,8 @@
+/.numeric/
+/.market/
+/raw/
+/bounds/
+/regular/
+/variants/
+/fits/
+/hourly/*.npz

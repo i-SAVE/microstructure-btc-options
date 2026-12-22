@@ -1,0 +1,7 @@
+# Python 3.12.14, for resampling, verification, sensitivity summaries and figures 1 to 4
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.0
+matplotlib==3.10.8
+fonttools==4.61.1
+pyarrow==26.0.1

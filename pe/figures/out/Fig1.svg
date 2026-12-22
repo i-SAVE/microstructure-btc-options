@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="476.220472pt" height="221.102362pt" viewBox="0 0 476.220472 221.102362" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 221.102362
+L 476.220472 221.102362
+L 476.220472 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 0.425197 14.173228
+L 141.307087 14.173228
+L 141.307087 94.110236
+L 0.425197 94.110236
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke: #b4b4b4; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 167.669291 14.173228
+L 308.551181 14.173228
+L 308.551181 94.110236
+L 167.669291 94.110236
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke: #b4b4b4; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 334.913386 14.173228
+L 475.795276 14.173228
+L 475.795276 94.110236
+L 334.913386 94.110236
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke: #b4b4b4; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 34.015748 207.382677
+L 416.692913 207.382677
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 65.346042 207.382677
+L 65.346042 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 132.482387 207.382677
+L 132.482387 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 201.85661 207.382677
+L 201.85661 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 271.230833 207.382677
+L 271.230833 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 338.367178 207.382677
+L 338.367178 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 407.741401 207.382677
+L 407.741401 209.933858
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #111111; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 0.425197 14.173228
+L 141.307087 14.173228
+L 141.307087 19.559055
+L 0.425197 19.559055
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #d9d9d9; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 6.80315 37.984252
+L 134.929134 37.984252
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #b4b4b4; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 167.669291 14.173228
+L 308.551181 14.173228
+L 308.551181 19.559055
+L 167.669291 19.559055
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #999999; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 174.047244 37.984252
+L 302.173228 37.984252
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #b4b4b4; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 334.913386 14.173228
+L 475.795276 14.173228
+L 475.795276 19.559055
+L 334.913386 19.559055
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #333333; stroke-width: 0.7; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 341.291339 37.984252
+L 469.417323 37.984252
+" clip-path="url(#p17341fa707)" style="fill: none; stroke: #b4b4b4; stroke-width: 0.6"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 34.015748 118.488189
+L 101.152093 118.488189
+L 101.152093 125.716535
+L 34.015748 125.716535
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 101.152093 118.488189
+L 132.482387 118.488189
+L 132.482387 125.716535
+L 101.152093 125.716535
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 132.482387 118.488189
+L 163.812681 118.488189
+L 163.812681 125.716535
+L 132.482387 125.716535
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 38.491504 128.23937
+L 132.482387 128.23937
+L 132.482387 135.467717
+L 38.491504 135.467717
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 132.482387 128.23937
+L 163.812681 128.23937
+L 163.812681 135.467717
+L 132.482387 135.467717
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 163.812681 128.23937
+L 195.142976 128.23937
+L 195.142976 135.467717
+L 163.812681 135.467717
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 69.821799 137.990551
+L 163.812681 137.990551
+L 163.812681 145.218898
+L 69.821799 145.218898
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 163.812681 137.990551
+L 195.142976 137.990551
+L 195.142976 145.218898
+L 163.812681 145.218898
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 195.142976 137.990551
+L 226.47327 137.990551
+L 226.47327 145.218898
+L 195.142976 145.218898
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 101.152093 147.741732
+L 195.142976 147.741732
+L 195.142976 154.970079
+L 101.152093 154.970079
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 195.142976 147.741732
+L 226.47327 147.741732
+L 226.47327 154.970079
+L 195.142976 154.970079
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 226.47327 147.741732
+L 257.803564 147.741732
+L 257.803564 154.970079
+L 226.47327 154.970079
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 132.482387 157.492913
+L 226.47327 157.492913
+L 226.47327 164.72126
+L 132.482387 164.72126
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 226.47327 157.492913
+L 257.803564 157.492913
+L 257.803564 164.72126
+L 226.47327 164.72126
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 257.803564 157.492913
+L 289.133858 157.492913
+L 289.133858 164.72126
+L 257.803564 164.72126
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 163.812681 167.244094
+L 257.803564 167.244094
+L 257.803564 174.472441
+L 163.812681 174.472441
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 257.803564 167.244094
+L 289.133858 167.244094
+L 289.133858 174.472441
+L 257.803564 174.472441
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 289.133858 167.244094
+L 320.464153 167.244094
+L 320.464153 174.472441
+L 289.133858 174.472441
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 195.142976 176.995276
+L 289.133858 176.995276
+L 289.133858 184.223622
+L 195.142976 184.223622
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 289.133858 176.995276
+L 320.464153 176.995276
+L 320.464153 184.223622
+L 289.133858 184.223622
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 320.464153 176.995276
+L 351.794447 176.995276
+L 351.794447 184.223622
+L 320.464153 184.223622
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 226.47327 186.746457
+L 320.464153 186.746457
+L 320.464153 193.974803
+L 226.47327 193.974803
+z
+" clip-path="url(#p17341fa707)" style="fill: #d9d9d9; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 320.464153 186.746457
+L 351.794447 186.746457
+L 351.794447 193.974803
+L 320.464153 193.974803
+z
+" clip-path="url(#p17341fa707)" style="fill: #999999; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 351.794447 186.746457
+L 383.124741 186.746457
+L 383.124741 193.974803
+L 351.794447 193.974803
+z
+" clip-path="url(#p17341fa707)" style="fill: #333333; stroke: #ffffff; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 257.803564 196.497638
+L 351.794447 196.497638
+L 351.794447 203.725984
+L 257.803564 203.725984
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 351.794447 196.497638
+L 383.124741 196.497638
+L 383.124741 203.725984
+L 351.794447 203.725984
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 383.124741 196.497638
+L 414.455035 196.497638
+L 414.455035 203.725984
+L 383.124741 203.725984
+z
+" clip-path="url(#p17341fa707)" style="fill: #ffffff; stroke-dasharray: 1,0.6; stroke-dashoffset: 0; stroke: #777777; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 149.669291 46.771654
+L 159.874016 54.141732
+L 149.669291 61.511811
+z
+" clip-path="url(#p17341fa707)" style="fill: #6e6e6e"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 316.913386 46.771654
+L 327.11811 54.141732
+L 316.913386 61.511811
+z
+" clip-path="url(#p17341fa707)" style="fill: #6e6e6e"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 389.838375 116.787402
+L 389.838375 207.382677
+" clip-path="url(#p17341fa707)" style="fill: none; stroke-dasharray: 2.1,1.05; stroke-dashoffset: 0; stroke: #111111; stroke-width: 0.7"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="8.498877" transform="rotate(-0 0 8.498877)">(а) Выбор правила в каждом окне</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="32.01378" transform="rotate(-0 6.80315 32.01378)">Обучение (до 42 суток)</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="49.194024" transform="rotate(-0 6.80315 49.194024)">Случайный лес оценивает</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="59.282329" transform="rotate(-0 6.80315 59.282329)">IV по признакам контракта</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="69.345321" transform="rotate(-0 6.80315 69.345321)">и рынка. Из оценки IV</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="79.408313" transform="rotate(-0 6.80315 79.408313)">вычисляются дельта</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="6.80315" y="89.471305" transform="rotate(-0 6.80315 89.471305)">и гамма опциона</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="31.915342" transform="rotate(-0 174.047244 31.915342)">Проверка (14 суток)</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="49.219337" transform="rotate(-0 174.047244 49.219337)">Из 380 вариантов при</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="59.282329" transform="rotate(-0 174.047244 59.282329)">частоте сделок до 10 %</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="69.431102" transform="rotate(-0 174.047244 69.431102)">выбирают минимум суммы</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="79.408313" transform="rotate(-0 174.047244 79.408313)">средних издержек на шаг</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="174.047244" y="89.471305" transform="rotate(-0 174.047244 89.471305)">и RMSE с весом κ</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="31.915342" transform="rotate(-0 341.291339 31.915342)">Тест (14 суток)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="49.219337" transform="rotate(-0 341.291339 49.219337)">В тесте сравнивают</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="59.380766" transform="rotate(-0 341.291339 59.380766)">выбранное правило</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="69.345321" transform="rotate(-0 341.291339 69.345321)">с базовой полосой.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="79.408313" transform="rotate(-0 341.291339 79.408313)">Отрицательная разность</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="341.291339" y="89.471305" transform="rotate(-0 341.291339 89.471305)">означает выигрыш</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="107.711475" transform="rotate(-0 0 107.711475)">(б) Начало теста в 2023 г. Из девяти окон отобраны шесть</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="107.613038" transform="rotate(-0 476.220472 107.613038)">Часы начала шагов</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="124.691778" transform="rotate(-0 0 124.691778)">01.07</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="124.691778" transform="rotate(-0 476.220472 124.691778)">335</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="134.442959" transform="rotate(-0 0 134.442959)">15.07</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="134.442959" transform="rotate(-0 476.220472 134.442959)">335</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="144.19414" transform="rotate(-0 0 144.19414)">29.07</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="144.19414" transform="rotate(-0 476.220472 144.19414)">333</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="153.945321" transform="rotate(-0 0 153.945321)">12.08</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="153.945321" transform="rotate(-0 476.220472 153.945321)">331</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="163.696502" transform="rotate(-0 0 163.696502)">26.08</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="163.696502" transform="rotate(-0 476.220472 163.696502)">295</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="173.447683" transform="rotate(-0 0 173.447683)">09.09</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="173.447683" transform="rotate(-0 476.220472 173.447683)">исключено</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="183.198864" transform="rotate(-0 0 183.198864)">23.09</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="183.198864" transform="rotate(-0 476.220472 183.198864)">исключено</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="192.950046" transform="rotate(-0 0 192.950046)">07.10</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="192.950046" transform="rotate(-0 476.220472 192.950046)">335</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: start; fill: #111111" x="0" y="202.701227" transform="rotate(-0 0 202.701227)">21.10</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="476.220472" y="202.701227" transform="rotate(-0 476.220472 202.701227)">исключено</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="65.346042" y="216.406738" transform="rotate(-0 65.346042 216.406738)">01.06</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="132.482387" y="216.406738" transform="rotate(-0 132.482387 216.406738)">01.07</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="201.85661" y="216.406738" transform="rotate(-0 201.85661 216.406738)">01.08</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="271.230833" y="216.406738" transform="rotate(-0 271.230833 216.406738)">01.09</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="338.367178" y="216.406738" transform="rotate(-0 338.367178 216.406738)">01.10</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: middle; fill: #111111" x="407.741401" y="216.406738" transform="rotate(-0 407.741401 216.406738)">01.11</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 9px; font-family: 'Liberation Serif'; text-anchor: end; fill: #111111" x="387.00373" y="124.691778" transform="rotate(-0 387.00373 124.691778)">конец данных</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p17341fa707">
+   <rect x="0" y="0" width="476.220472" height="221.102362"/>
+  </clipPath>
+ </defs>
+</svg>

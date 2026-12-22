@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this code or the derived data, please cite the article below."
+type: software
+title: "Two-level assessment of the value of market microstructure information for implied volatility estimation and delta-hedging of Bitcoin options: code and derived data"
+version: 2.0.0
+date-released: 2026-10-23
+authors:
+  - family-names: Kistin
+    given-names: Ilya
+    orcid: "https://orcid.org/0009-0001-8300-6461"
+    affiliation: "Moscow Institute of Physics and Technology (National Research University); Tsentralny University"
+  - family-names: Isaev
+    given-names: Sharip
+    orcid: "https://orcid.org/0009-0006-8141-5110"
+    affiliation: "ITMO University"
+repository-code: "https://github.com/i-SAVE/microstructure-btc-options"
+license: MIT
+keywords:
+  - Bitcoin options
+  - implied volatility
+  - market microstructure
+  - delta hedging
+  - transaction costs
+  - no-trade zone
+  - data leakage
+  - machine learning
+preferred-citation:
+  type: article
+  title: "Two-Level Assessment of the Value of Market Microstructure Information for Implied Volatility Estimation and Delta-Hedging of Bitcoin Options"
+  authors:
+    - family-names: Kistin
+      given-names: Ilya
+      orcid: "https://orcid.org/0009-0001-8300-6461"
+    - family-names: Isaev
+      given-names: Sharip
+      orcid: "https://orcid.org/0009-0006-8141-5110"
+  year: 2026
+  notes: "Manuscript; the Russian title is «Двухуровневая оценка ценности микроструктурной информации при оценивании подразумеваемой волатильности и дельта-хеджировании опционов на биткоин»."

@@ -1,0 +1,7 @@
+start_utc,hours,steps_II,rule_I,rmse_I_usdt,trade_pct_I,diff_I_per1000,rule_II,rmse_II_usdt,trade_pct_II,diff_II_per1000
+2023-07-01,335,32653,adaptive,60.80,2.47,-1.90,adaptive,60.80,2.47,-2.08
+2023-07-15,335,23406,adaptive,106.37,1.66,0.60,adaptive,106.37,2.02,1.32
+2023-07-29,333,24302,adaptive,95.98,0.60,1.64,adaptive,95.95,0.14,-3.01
+2023-08-12,331,17931,threshold,106.92,0.17,-31.35,ww,108.19,0.40,29.63
+2023-08-26,295,27552,adaptive,97.11,3.55,1.95,adaptive,97.11,3.60,2.21
+2023-10-07,335,29815,adaptive,66.16,0.86,-4.05,adaptive,66.49,0.88,12.64

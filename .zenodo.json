@@ -1,13 +1,30 @@
 {
-  "title": "Two-level assessment of the value of market microstructure information for implied volatility estimation and delta-hedging of Bitcoin options: code and derived data",
-  "version": "2.0.0",
-  "description": "Code, derived results and figures for the article by I. Kistin and Sh. Isaev. The pipeline downloads public Binance BTCUSDT option (EOHSummary) and spot data for September-October 2023, verifies them by SHA-256, estimates implied volatility with five models under leakage control, backtests hourly delta hedging with six rebalancing rules (hourly, Leland, fixed threshold, fixed band, Whalley-Wilmott band, adaptive threshold) and regenerates every number, table and figure of the article. Release v2.0.0 supersedes v1.0.0.",
+  "title": "Delta hedging of Bitcoin and Ether options under a rebalancing frequency constraint",
+  "description": "Replication software and derived results for comparing delta-hedging rules under a 10% validation cap on the share of contract-hour steps with a change in the hedge position. The package preserves the initial Bitcoin study and adds rolling tests on Binance Bitcoin and Ether options for May–October 2023. It includes a grid of 380 configurations, six eligible test periods per asset, 155,659 BTC and 183,853 ETH hedging steps, sensitivity analysis of transaction costs and rule selection, and calibration and validation results from 6,840 simulation series. The supplement distinguishes the reconstructed specification I* from the main calculation II. It includes source code, aggregated inputs, result tables, four figures, and a standard-library verification script. Raw market archives are obtained separately using the supplied download manifest and SHA-256 checksums.",
   "upload_type": "software",
   "access_right": "open",
-  "license": "MIT",
+  "license": "mit",
   "creators": [
-    {"name": "Kistin, Ilya", "orcid": "0009-0001-8300-6461", "affiliation": "Moscow Institute of Physics and Technology (National Research University); Tsentralny University"},
-    {"name": "Isaev, Sharip", "orcid": "0009-0006-8141-5110", "affiliation": "ITMO University"}
+    {
+      "name": "Kistin, Ilya",
+      "orcid": "0009-0001-8300-6461",
+      "affiliation": "Moscow Institute of Physics and Technology (National Research University); Tsentralny University"
+    },
+    {
+      "name": "Isaev, Sharip",
+      "orcid": "0009-0006-8141-5110",
+      "affiliation": "ITMO University"
+    }
   ],
-  "keywords": ["Bitcoin options", "implied volatility", "market microstructure", "delta hedging", "transaction costs", "no-trade zone", "data leakage", "machine learning"]
+  "keywords": [
+    "Bitcoin options",
+    "Ether options",
+    "delta hedging",
+    "transaction costs",
+    "no-trade band",
+    "implied volatility",
+    "stationary bootstrap",
+    "simultaneous inference",
+    "rebalancing frequency"
+  ]
 }

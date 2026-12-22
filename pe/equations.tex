@@ -1,0 +1,24 @@
+\documentclass{article}\usepackage{amsmath,amssymb}\begin{document}
+\begin{equation}x_t=(x_t^G,x_t^L,x_t^M),\quad x_t^G=(k_t,T_t,\iota),\quad k_t=\ln(S_t/K)\tag{1}\end{equation}
+\begin{equation}\hat\sigma_t=f(x_t^E),\quad \Delta_t=\frac{\partial C_{\mathrm{BS}}}{\partial S_t},\quad \Gamma_t=\frac{\partial^2 C_{\mathrm{BS}}}{\partial S_t^2}\tag{2}\end{equation}
+\begin{equation}\varphi_t=\rho(\hat\sigma_t,\Delta_t,\Gamma_t,\varphi_{t-1},x_t^D),\quad u_t=\varphi_t-\varphi_{t-1}\tag{3}\end{equation}
+\begin{equation}\ell_{t+1}=C_{t+1}-C_t-\varphi_t(S_{t+1}-S_t)-c_t|u_t|S_t,\quad c_t=c_f+\tfrac12 s_t^{\mathrm{spot}}\tag{4}\end{equation}
+\begin{equation}J=(\mathrm{RMSE}(\ell),\mathrm{VaR}_{95}(-\ell),\mathrm{ES}_{95}(-\ell),\mathrm{TC})\tag{5}\end{equation}
+\begin{equation}\mathrm{RMSE}(\ell)=\sqrt{\frac{1}{N}\sum_t\ell_{t+1}^2},\quad \mathrm{TC}=\sum_t c_t|u_t|S_t\tag{6}\end{equation}
+\begin{equation}V_E=J(f(x^G),\rho)-J(f(x),\rho)\tag{7}\end{equation}
+\begin{equation}V_D=J(f,\rho(\cdot,\varnothing))-J(f,\rho(\cdot,x^D))\tag{8}\end{equation}
+\begin{equation}\lambda_{ij}=\frac{\mathrm{TC}(\rho_j)-\mathrm{TC}(\rho_i)}{\mathrm{RMSE}(\rho_i)-\mathrm{RMSE}(\rho_j)}\tag{9}\end{equation}
+\begin{equation}\Phi_{\kappa_\Sigma}(f,\rho)=\mathrm{TC}(f,\rho)+\kappa_\Sigma\,\mathrm{RMSE}(f,\rho)\tag{10}\end{equation}
+\begin{equation}\theta_r^*\in\arg\min_{\theta\in\Theta_r,\ F_{\mathrm{val}}(\theta)\leq\varepsilon}\mathrm{RMSE}_{\mathrm{val}}(\theta)\tag{11}\end{equation}
+\begin{equation}\hat\sigma^2(k,T)=\max\{10^{-6},\hat\beta_0+\hat\beta_1 T+\hat\beta_2|k|+\hat\beta_3 k^2+\hat\beta_4 T k^2\}\tag{12}\end{equation}
+\begin{equation}\sigma_{L,t}^2=\hat\sigma_t^2\left(1+\sqrt{\frac{2}{\pi}}\frac{2c_t}{\hat\sigma_t\sqrt{\tau}}\right)\tag{13}\end{equation}
+\begin{equation}\varphi_t=\varphi_{t-1}+(\Delta_t-\varphi_{t-1})I(\Delta_t-\varphi_{t-1},\theta)\tag{14}\end{equation}
+\begin{equation}\varphi_t=\min\{\max\{\varphi_{t-1},\Delta_t-h\},\Delta_t+h\}\tag{15}\end{equation}
+\begin{equation}h_t=\left(\frac{3c_t S_t\Gamma_t^2}{2\gamma}\right)^{1/3}\tag{16}\end{equation}
+\begin{equation}\theta_t=\mathrm{clip}\left[\theta_0\left(\frac{s_t^{\mathrm{rel}}}{\tilde s}\right)^a\left(\frac{\widetilde{\mathrm{OI}}}{\max(\mathrm{OI}_t,1)}\right)^b\left(\frac{\mathrm{RV}_t}{\widetilde{\mathrm{RV}}}\right)^c,\frac{\theta_0}{4},8\theta_0\right]\tag{17}\end{equation}
+\begin{equation}U_{jb}(\kappa)=\Delta\hat C+\kappa\Delta\hat R+q_{1-\alpha}\sqrt{v_{CC}+2\kappa v_{CR}+\kappa^2 v_{RR}}\tag{18}\end{equation}
+\begin{equation}T^*=\max\left\{\max_{j,b}\sup_{0\leq\kappa\leq 0.20}\frac{A_{jb}+B_{jb}\kappa}{\sqrt{v_{jb}(\kappa)}},\ \max_j\frac{\hat F_j-F_j^*}{s_{F,j}}\right\}\tag{18a}\end{equation}
+\begin{equation}\kappa_{\mathrm{stat}}=\frac{A v_{CR}-B v_{CC}}{B v_{CR}-A v_{RR}}\tag{19}\end{equation}
+\begin{equation}\psi_h=\frac{1}{W}\left(c_h-\hat C n_h,\ \frac{e_h-\hat R^2 n_h}{2\hat R},\ f_h-\hat F n_h\right)\tag{19a}\end{equation}
+\begin{equation}U_{jb}(\kappa)<0,\qquad \hat F_j+q_{1-\alpha}\hat\sigma_{F,j}\leq\varepsilon\tag{20}\end{equation}
+\end{document}

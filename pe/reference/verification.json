@@ -1,0 +1,40 @@
+{
+  "backtest_results.json": {
+    "n_numeric": 2228,
+    "max_abs_error": 9.094947017729282e-13,
+    "errors_above_1e_9": 0
+  },
+  "counts.json": {
+    "n_numeric": 13,
+    "max_abs_error": 0,
+    "errors_above_1e_9": 0
+  },
+  "estimation_mid_results.json": {
+    "n_numeric": 67,
+    "max_abs_error": 2.7755575615628914e-17,
+    "errors_above_1e_9": 0
+  },
+  "estimation_results.json": {
+    "n_numeric": 164,
+    "max_abs_error": 2.2737367544323206e-13,
+    "errors_above_1e_9": 0
+  },
+  "extra_results.json": {
+    "n_numeric": 259,
+    "max_abs_error": 5.684341886080802e-14,
+    "errors_above_1e_9": 0
+  },
+  "hedge_quote_iv.json": {
+    "n_numeric": 30,
+    "max_abs_error": 0.0,
+    "errors_above_1e_9": 0
+  },
+  "timeblock_cis.json": {
+    "n_numeric": 111,
+    "max_abs_error": 0.00023021774608231182,
+    "errors_above_1e_9": 18
+  },
+  "replicated_printed_tables123": true,
+  "table_values_matches": true,
+  "source_matches": 44
+}

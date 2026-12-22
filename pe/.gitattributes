@@ -1,0 +1,6 @@
+# Keep archived checksums and scripts identical across operating systems.
+* -text
+*.png binary
+*.pdf binary
+*.csv whitespace=cr-at-eol
+*.json whitespace=cr-at-eol

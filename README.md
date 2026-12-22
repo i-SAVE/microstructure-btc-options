@@ -1,6 +1,28 @@
-# Two-level value of market microstructure information: IV estimation and delta hedging of Bitcoin options
+# Delta hedging of Bitcoin and Ether options under a rebalancing frequency constraint
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21570771.svg)](https://doi.org/10.5281/zenodo.21570771)
+[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Replication package v3.0.0
+
+This release extends the original BTC study to Bitcoin and Ether options. It compares 380 configurations across six common test periods per asset, with a 10% limit on the proportion of validation steps involving a trade. The limit can be exceeded on the test sample.
+
+**Related manuscript** — Sharip M. Isaev, Ilya A. Kistin and Marina V. Bolsunovskaya. *Choosing a delta-hedging rule for Bitcoin and Ether options under a rebalancing frequency constraint*.
+
+Run the offline checks with Python 3.10 or later from the repository root.
+
+```bash
+python3 pe/verify.py
+```
+
+- [Replication instructions in Russian](pe/README.md) and [input manifest](pe/inputs.csv)
+- [Rolling aggregates](pe/results/rolling.csv), [simulation results](pe/results/) and [tables](pe/tables/)
+- [Figures and data](pe/figures/README.md) and [ready-to-use plots](pe/figures/out/)
+- [Software citation](CITATION.cff) and [Zenodo metadata](.zenodo.json)
+
+The DOI badge identifies the version family. For exact reproducibility, cite the DOI of the archived version you use. The DOI [10.5281/zenodo.21570772](https://doi.org/10.5281/zenodo.21570772) identifies v1.0.0 only.
+
+## Original BTC study
 
 Code, derived results and figures for the article
 
@@ -12,7 +34,7 @@ Authors: Ilya A. Kistin (Moscow Institute of Physics and Technology; Tsentralny 
 [0009-0001-8300-6461](https://orcid.org/0009-0001-8300-6461); Sharip M. Isaev (ITMO University), ORCID
 [0009-0006-8141-5110](https://orcid.org/0009-0006-8141-5110).
 
-Release **v2.0.0** corresponds to the article. Every number, table and figure of the article is produced by the
+The [**v2.0.0** source snapshot](https://github.com/i-SAVE/microstructure-btc-options/tree/7bba98c03439e70d43a372f6c1b05279048ffa6f) corresponds to the original BTC manuscript. Every number, table and figure of the article is produced by the
 scripts in `code/`; the committed outputs in `data/` and `figs/` are the ones reported in the article.
 
 ## What the study does
@@ -106,6 +128,8 @@ LICENSE          MIT
 
 ## Version history
 
+* **v3.0.0** adds the BTC and ETH replication supplement, sensitivity analyses and simulation checks.
+
 * **v2.0.0** (2026-10-23) — matches the article: corrected time alignment and spot underlying, leakage-controlled
   features, spot-spread cost model, validation-based tuning, Whalley–Wilmott benchmark, bootstrap inference,
   two IV targets (mark IV and quote IV).
@@ -114,5 +138,4 @@ LICENSE          MIT
 
 ## Citation and license
 
-Please cite the article (see `CITATION.cff`). Code: MIT License. Market data © Binance, subject to Binance's terms of
-use; no raw data are redistributed in this repository.
+For v3.0.0, use [CITATION.cff](CITATION.cff). The [archived citation for the original BTC study](pe/reference/CITATION_BTC.cff) is also available. The [MIT license](LICENSE) applies to the software. Market data remain subject to Binance’s terms of use. No raw market archives are redistributed.

@@ -1,0 +1,142 @@
+[
+  {
+    "path": ".gitignore",
+    "expected": "219fc3f88615ce6f4821ce511fd00c155987d626",
+    "actual": "219fc3f88615ce6f4821ce511fd00c155987d626"
+  },
+  {
+    "path": ".zenodo.json",
+    "expected": "28f5497ccf5ba41e81a93e79697d0c4d64d9492f",
+    "actual": "28f5497ccf5ba41e81a93e79697d0c4d64d9492f"
+  },
+  {
+    "path": "CITATION.cff",
+    "expected": "cb149ab49178ccd25099a6e425bac1e798eba6cf",
+    "actual": "cb149ab49178ccd25099a6e425bac1e798eba6cf"
+  },
+  {
+    "path": "LICENSE",
+    "expected": "1cea7da78528ec1518817d712d6f230353d7b4a9",
+    "actual": "1cea7da78528ec1518817d712d6f230353d7b4a9"
+  },
+  {
+    "path": "README.md",
+    "expected": "dabc89d5e965cff82e32cb02d37dbef6f1193084",
+    "actual": "dabc89d5e965cff82e32cb02d37dbef6f1193084"
+  },
+  {
+    "path": "code/backtest.py",
+    "expected": "69d2025869ed5a5dcfd20699d518dbc38b3adefe",
+    "actual": "69d2025869ed5a5dcfd20699d518dbc38b3adefe"
+  },
+  {
+    "path": "code/data_prep.py",
+    "expected": "549dd1307251d5f4a0d9817f753adf17cf43de84",
+    "actual": "549dd1307251d5f4a0d9817f753adf17cf43de84"
+  },
+  {
+    "path": "code/download_data.py",
+    "expected": "72a036815753e171a631daa27a8c49a6c5a65ae6",
+    "actual": "72a036815753e171a631daa27a8c49a6c5a65ae6"
+  },
+  {
+    "path": "code/estimation.py",
+    "expected": "f994e32a56301c2d64f39a04f7a9206e379ce478",
+    "actual": "f994e32a56301c2d64f39a04f7a9206e379ce478"
+  },
+  {
+    "path": "code/estimation_mid.py",
+    "expected": "0e5267acd6bdfc1a10074e28836260e6c5500bec",
+    "actual": "0e5267acd6bdfc1a10074e28836260e6c5500bec"
+  },
+  {
+    "path": "code/extra.py",
+    "expected": "6a8c33bc8444aa0e81b6b5ff47450675e30801fa",
+    "actual": "6a8c33bc8444aa0e81b6b5ff47450675e30801fa"
+  },
+  {
+    "path": "code/fig_scheme.py",
+    "expected": "156dfd712de74991c2b383854e6f6f6033117094",
+    "actual": "156dfd712de74991c2b383854e6f6f6033117094"
+  },
+  {
+    "path": "code/figures.py",
+    "expected": "60320db46a8dde5926436f0921ad7da2fdc0acea",
+    "actual": "60320db46a8dde5926436f0921ad7da2fdc0acea"
+  },
+  {
+    "path": "code/hedge_quote_iv.py",
+    "expected": "9c5b4d38f2c46e630af343816c357f98ef57b5d6",
+    "actual": "9c5b4d38f2c46e630af343816c357f98ef57b5d6"
+  },
+  {
+    "path": "code/run_all.sh",
+    "expected": "3c4f100c81f47caf5a3500bfbffda7b120ff7397",
+    "actual": "3c4f100c81f47caf5a3500bfbffda7b120ff7397"
+  },
+  {
+    "path": "code/spot_spread.py",
+    "expected": "fbca8853c8e8a16529d859afe857b708204b2cc9",
+    "actual": "fbca8853c8e8a16529d859afe857b708204b2cc9"
+  },
+  {
+    "path": "code/table_values.py",
+    "expected": "a3f07811a485f9962887958e5cb7401859b91227",
+    "actual": "a3f07811a485f9962887958e5cb7401859b91227"
+  },
+  {
+    "path": "data/backtest_results.json",
+    "expected": "ca20dec25f9bbf82b68df3ff78a3ec01855f9106",
+    "actual": "ca20dec25f9bbf82b68df3ff78a3ec01855f9106"
+  },
+  {
+    "path": "data/counts.json",
+    "expected": "8fb7dcd9ecd6e6c11634fc0789eb2bd055087810",
+    "actual": "8fb7dcd9ecd6e6c11634fc0789eb2bd055087810"
+  },
+  {
+    "path": "data/estimation_mid_results.json",
+    "expected": "13af9ad027c4e291e03ddd5ad01b6d6c4c24e217",
+    "actual": "13af9ad027c4e291e03ddd5ad01b6d6c4c24e217"
+  },
+  {
+    "path": "data/estimation_results.json",
+    "expected": "29e8c897a2d305ecaab19dad9ffe089299ad9f68",
+    "actual": "29e8c897a2d305ecaab19dad9ffe089299ad9f68"
+  },
+  {
+    "path": "data/extra_results.json",
+    "expected": "fa635f0996ac8cfbb130e27f930d8bfd7b30d0ca",
+    "actual": "fa635f0996ac8cfbb130e27f930d8bfd7b30d0ca"
+  },
+  {
+    "path": "data/hedge_quote_iv.json",
+    "expected": "355cb41fcca734ca04d1a8b401446ecd70a24c9c",
+    "actual": "355cb41fcca734ca04d1a8b401446ecd70a24c9c"
+  },
+  {
+    "path": "data/input_manifest.csv",
+    "expected": "09f35659dcf542c06d9e7496b09fdba9fa3ae3b3",
+    "actual": "09f35659dcf542c06d9e7496b09fdba9fa3ae3b3"
+  },
+  {
+    "path": "data/spot_spread.parquet",
+    "expected": "de997454df10d0a21aaf8a186b64623d8cd1c56f",
+    "actual": "de997454df10d0a21aaf8a186b64623d8cd1c56f"
+  },
+  {
+    "path": "figs/Fig1.svg",
+    "expected": "08a43a24803a9f59b610ee3aa5ae8328976d0360",
+    "actual": "08a43a24803a9f59b610ee3aa5ae8328976d0360"
+  },
+  {
+    "path": "requirements.txt",
+    "expected": "f442d419a27e0892fada88c471d36e87a79ba35a",
+    "actual": "f442d419a27e0892fada88c471d36e87a79ba35a"
+  },
+  {
+    "path": "supplementary/table_values.txt",
+    "expected": "9d5bc12b431e0bd0b883d539bd99b5abd87e218f",
+    "actual": "9d5bc12b431e0bd0b883d539bd99b5abd87e218f"
+  }
+]

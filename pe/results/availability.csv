@@ -1,0 +1,19 @@
+asset,date,url,http,magic4,bytes
+BTC,2023-10-07,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2023-10-07.zip,200,504b0304,279826
+BTC,2024-01-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2024-01-15.zip,HTTP Error 404: Not Found,,
+BTC,2024-04-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2024-04-15.zip,HTTP Error 404: Not Found,,
+BTC,2024-07-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2024-07-15.zip,HTTP Error 404: Not Found,,
+BTC,2024-10-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2024-10-15.zip,HTTP Error 404: Not Found,,
+BTC,2025-01-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2025-01-15.zip,HTTP Error 404: Not Found,,
+BTC,2025-04-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2025-04-15.zip,HTTP Error 404: Not Found,,
+BTC,2025-07-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2025-07-15.zip,HTTP Error 404: Not Found,,
+BTC,2025-10-15,https://data.binance.vision/data/option/daily/EOHSummary/BTCUSDT/BTCUSDT-EOHSummary-2025-10-15.zip,HTTP Error 404: Not Found,,
+ETH,2023-10-07,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2023-10-07.zip,200,504b0304,385590
+ETH,2024-01-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2024-01-15.zip,HTTP Error 404: Not Found,,
+ETH,2024-04-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2024-04-15.zip,HTTP Error 404: Not Found,,
+ETH,2024-07-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2024-07-15.zip,HTTP Error 404: Not Found,,
+ETH,2024-10-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2024-10-15.zip,HTTP Error 404: Not Found,,
+ETH,2025-01-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2025-01-15.zip,HTTP Error 404: Not Found,,
+ETH,2025-04-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2025-04-15.zip,HTTP Error 404: Not Found,,
+ETH,2025-07-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2025-07-15.zip,HTTP Error 404: Not Found,,
+ETH,2025-10-15,https://data.binance.vision/data/option/daily/EOHSummary/ETHUSDT/ETHUSDT-EOHSummary-2025-10-15.zip,HTTP Error 404: Not Found,,
